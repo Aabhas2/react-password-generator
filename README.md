@@ -1,12 +1,65 @@
-# React + Vite
+# React Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern password generator built with React and styled with Tailwind CSS. Generate secure passwords with customizable length and character types.
 
-Currently, two official plugins are available:
+![Password Generator Preview](pass.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Generate random passwords
+- Customize password length (6-100 characters)
+- Include/exclude numbers
+- Include/exclude special characters
+- Copy to clipboard functionality
+- Modern UI with gradient effects
+- Responsive design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built With
+
+- React
+- Tailwind CSS
+- Vite
+
+## Getting Started
+
+1. Clone the repository
+```bash
+git clone https://github.com/Aabhas2/react-password-generator.git
+```
+
+2. Install dependencies
+```bash
+cd react-password-generator
+npm install
+```
+
+3. Run the development server
+```bash
+npm run dev
+```
+
+4. Open your browser and visit `http://localhost:5173`
+
+## Usage
+
+1. Adjust password length using the slider
+2. Toggle numbers and special characters using checkboxes
+3. Click the "Copy" button to copy the password to clipboard
+4. Password automatically regenerates when settings are changed
+
+## Project Structure
+
+```
+src/
+  ├── App.jsx        # Main application component
+  ├── main.jsx      # Application entry point
+  └── index.css     # Global styles
+```
+
+## License
+
+This project is open source and available under the MIT License.
+
+---
+Created by [Aabhas2](https://github.com/Aabhas2)
+
